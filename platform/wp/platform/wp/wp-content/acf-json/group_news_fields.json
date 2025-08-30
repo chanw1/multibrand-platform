@@ -1,0 +1,37 @@
+{
+    "key": "group_news_fields",
+    "title": "News Fields",
+    "fields": [
+        {
+            "key": "field_news_subtitle",
+            "label": "Subtitle",
+            "name": "subtitle",
+            "type": "text"
+        },
+        {
+            "key": "field_news_cta_link",
+            "label": "CTA Link",
+            "name": "cta_link",
+            "type": "url"
+        },
+        {
+            "key": "field_news_highlight_image",
+            "label": "Highlight Image",
+            "name": "highlight_image",
+            "type": "image",
+            "return_format": "array"
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "post_type",
+                "operator": "==",
+                "value": "news"
+            }
+        ]
+    ],
+    "active": true,
+    "show_in_graphql": true,
+    "graphql_field_name": "newsFields"
+}
